@@ -34,10 +34,10 @@ index 4ef88f19081c6eb3ef67f3799432339c698092ae..b866e0425dc800bfefdb262d10ad78d7
  		end
  		MPAPI._internal.set_ready(true)
 diff --git a/networking/connection.lua b/networking/connection.lua
-index 36dc805de7b9ce4ca7d9da17914b68911464ad72..a4648bcf0d381a84409e5668e16023991f33c341 100644
+index 4a124984b0db4475a1d3119929edc6621aa3e0e8..7a10d051ff913d6d3203726b555ddb11fb5fb73e 100644
 --- a/networking/connection.lua
 +++ b/networking/connection.lua
-@@ -424,17 +424,26 @@ function connection:_on_device_session(session)
+@@ -455,17 +455,26 @@ function connection:_on_device_session(session)
  	self:_nakama_session_init(session)
  end
  
@@ -73,7 +73,7 @@ index 36dc805de7b9ce4ca7d9da17914b68911464ad72..a4648bcf0d381a84409e5668e1602399
  		self:_on_device_session(session)
  	end)
  end
-@@ -505,12 +514,14 @@ function connection:connect()
+@@ -536,12 +545,14 @@ function connection:connect()
  		return
  	end
  
