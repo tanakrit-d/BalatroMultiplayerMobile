@@ -1,8 +1,8 @@
 diff --git a/tests/unit/matching_skip_timer_test.lua b/tests/unit/matching_skip_timer_test.lua
-index 707622648218410474a212e722501670a1345450..0594aa80749967560c990029ac938c511f37861e 100644
+index 222d8c8517bce7b2a1cd521fde6253c0ecbcc7f1..c1fa7406a13374257a31bd00bc0f02978627ae6c 100644
 --- a/tests/unit/matching_skip_timer_test.lua
 +++ b/tests/unit/matching_skip_timer_test.lua
-@@ -39,7 +39,7 @@ local function setup(cfg)
+@@ -40,7 +40,7 @@ local function setup(cfg)
  			PVP.GAME.timer = math.max(0, PVP.GAME.timer - a)
  		end
  	end
